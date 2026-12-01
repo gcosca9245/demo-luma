@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LUMA — Açaí bowls, built your way</title>
+<meta name="description" content="Thick-blended açaí, real fruit, and every topping is your call. Bowls, smoothies and toasts made fresh in about two minutes.">
+<link rel="icon" href="favicon/favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
+<link rel="manifest" href="favicon/site.webmanifest">
+<meta name="theme-color" content="#5B2BD6">
+<link rel="canonical" href="https://gcosca9245.github.io/demo-luma/">
+<meta property="og:title" content="LUMA — Açaí bowls, built your way">
+<meta property="og:image" content="https://gcosca9245.github.io/demo-luma/brand/luma_social-avatar_violett_1080.png">
+<meta property="og:description" content="Thick-blended açaí, real fruit, and every topping is your call.">
+<meta name="twitter:card" content="summary">
+<link rel="preload" as="image" href="img/bowl-final-d.avif" type="image/avif" media="(min-width: 768px)">
+<link rel="preload" as="image" href="img/bowl-final-m.avif" type="image/avif" media="(max-width: 767px)">
+  <script type="module" crossorigin src="./assets/index-B-sStQaZ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-xlPZuHYP.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="LUMA"><img class="brand__logo" src="brand/luma_wortmarke_positiv.svg" alt="" width="415" height="101"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#how">How it's made</a><a href="#bowls">Bowls</a><a href="#build">Build yours</a><a href="#smoothies">Smoothies</a><a href="#find">Find us</a>
+  </nav>
+  <div class="nav__right">
+    <a class="btn btn--primary btn--sm" href="#build">Build a bowl</a>
+    <button class="bag" id="bagBtn" aria-label="Bag, 0 items"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="bag__count" id="bagCount">0</span></button>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#how">How it's made</a><a href="#bowls">Bowls</a><a href="#build">Build yours</a><a href="#smoothies">Smoothies</a><a href="#find">Find us</a>
+  <a class="btn btn--primary" href="#build">Build a bowl</a>
+</div>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero__copy">
+    <p class="eyebrow"><span class="eyebrow__dot"></span>Açaí bowls, smoothies and toasts</p>
+    <h1 class="hero__title"><span class="line">Açaí bowls,</span> <span class="line">built <em class="grad">your way</em></span></h1>
+    <p class="hero__lead">Thick-blended açaí, real fruit, and every topping is your call. Made fresh in front of you in about two minutes.</p>
+    <div class="hero__cta">
+      <a class="btn btn--primary" href="#build">Build your bowl</a>
+      <a class="btn btn--ghost" href="#bowls">See the menu</a>
+    </div>
+    <dl class="stats">
+      <div><dt>100%</dt><dd>real fruit</dd></div>
+      <div><dt>0</dt><dd>syrups or fillers</dd></div>
+      <div><dt>2 min</dt><dd>made to order</dd></div>
+    </dl>
+    <p class="scrollcue"><span class="mouse"><i></i></span>Scroll to make a bowl</p>
+  </div>
+  <div class="hero__visual" aria-hidden="true">
+    <picture><source media="(max-width: 767px)" type="image/avif" srcset="img/bowl-final-m.avif"><source media="(max-width: 767px)" srcset="img/bowl-final-m.webp"><source type="image/avif" srcset="img/bowl-final-d.avif"><img class="hero__bowl" src="img/bowl-final-d.webp" alt="" width="1920" height="1080" fetchpriority="high"></picture>
+  </div>
+  <div class="floaters" aria-hidden="true">
+    <img class="fl fl--1" data-depth="1.2" src="img/ing/strawberry.webp" alt="">
+    <img class="fl fl--2" data-depth="0.6" src="img/ing/blueberry.webp" alt="">
+    <img class="fl fl--3" data-depth="0.9" src="img/ing/kiwi.webp" alt="">
+    <img class="fl fl--4" data-depth="1.4" src="img/ing/banana.webp" alt="">
+    <img class="fl fl--5" data-depth="0.8" src="img/ing/coconut.webp" alt="">
+    <img class="fl fl--6" data-depth="1.1" src="img/ing/dragonfruit.webp" alt="">
+  </div>
+</section>
+
+<!-- HOW IT'S MADE (pinned sequence) -->
+<section class="seq" id="how" data-steps="7" aria-label="How it's made">
+  <div class="seq__sticky">
+    <div class="seq__stage">
+      <canvas class="seq__canvas" data-seq="v1" ></canvas>
+      <img class="layer" data-layer="plain" data-src="step03-plain" alt="">
+      <canvas class="seq__canvas" data-seq="v2" ></canvas>
+      <canvas class="seq__canvas" data-seq="v3" ></canvas>
+      <div class="layer layer--exploded" data-layer="exploded"></div>
+      <img class="layer" data-layer="final" data-src="bowl-final" alt="">
+    </div>
+    <div class="cards">
+      <article class="card" data-side="l"><p class="card__k">Step one</p><h3>Frozen açaí <br>and whole fruit</h3><p>Unsweetened açaí packs, frozen the day they're picked, go in with whole bananas and berries. No ice, no water.</p></article>
+      <article class="card" data-side="r"><p class="card__k">Step two</p><h3>Blended thick, <br>not runny</h3><p>We blend slow and cold until it holds a spoon upright. That's the whole trick.</p></article>
+      <article class="card" data-side="l"><p class="card__k">Step three</p><h3>Poured to order</h3><p>Every bowl is blended when you order it, so it's frosty all the way down.</p></article>
+      <article class="card" data-side="r"><p class="card__k">Step four</p><h3>Topped the <br>way you like</h3><p>House granola, banana, berries and coconut, laid in rows so every spoon gets a bit of everything.</p></article>
+      <article class="card" data-side="l"><p class="card__k">Step five</p><h3>A little <br>drizzle</h3><p>Raw wildflower honey, or peanut butter if that's your thing. Never syrup.</p></article>
+      <article class="card" data-side="r"><p class="card__k">Step six</p><h3>Every layer <br>counts</h3><p>Fruit, crunch, base, bowl. Six honest ingredients you can name.</p></article>
+      <article class="card" data-side="l"><p class="card__k">Step seven</p><h3>Whole bowl, <br>two minutes</h3><p>From blender to your hands in about two minutes. Spoon's on us.</p></article>
+    </div>
+    <div class="stepper" aria-hidden="true">
+      <span class="stepper__n">01</span><span class="stepper__of">/07</span>
+      <span class="stepper__label">Frozen</span>
+      <span class="stepper__bar"><i></i></span>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE BOWLS -->
+<section class="bowls" id="bowls" aria-label="Signature bowls">
+  <div class="bowls__sticky">
+    <header class="bowls__head">
+      <p class="eyebrow eyebrow--c"><span class="eyebrow__dot"></span>Signature bowls</p>
+      <h2>Five bowls we'd order ourselves</h2>
+    </header>
+    <div class="bowls__stage">
+      <div class="bigwords" aria-hidden="true"></div>
+      <div class="bowlimgs" aria-hidden="true"></div>
+    </div>
+    <div class="bowls__info">
+      <div class="bowls__names"></div>
+      <div class="bowls__buy">
+        <span class="price"><b id="bowlPrice">$11.95</b><small>16 oz</small></span>
+        <button class="btn btn--primary btn--sm" data-add="bowl">Add to bag</button>
+        <a class="btn btn--ghost btn--sm" href="#build" id="makeYours">Make it yours</a>
+      </div>
+      <div class="dots" aria-label="Choose a bowl"></div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILD -->
+<section class="build" id="build" aria-labelledby="buildTitle">
+  <div class="build__intro">
+    <p class="eyebrow"><span class="eyebrow__dot"></span>Make your own</p>
+    <h2 id="buildTitle">Build your bowl</h2>
+    <p class="lead">Pick a base, add your toppings and watch it come together. This is how we build it at the counter.</p>
+  </div>
+  <div class="build__grid">
+    <div class="build__preview">
+      <div class="build__sticky">
+        <div class="pbowl"><img id="pbowlImg" src="img/bowl-acai.webp" alt="Preview of your bowl" width="1000" height="1000"></div>
+        <div class="summary">
+          <div><p class="summary__t" id="sumTitle">Your açaí bowl</p><p class="summary__s" id="sumSub">Large · 3 fruits · 1 crunch</p></div>
+          <b class="summary__p" id="sumPrice">$14.95</b>
+          <button class="btn btn--primary btn--sm" data-add="custom">Add to bag</button>
+        </div>
+      </div>
+    </div>
+    <form class="opts" id="opts" onsubmit="return false">
+      <div class="opt">
+        <p class="opt__k">Start from a favorite</p>
+        <div class="presets" id="presets"></div>
+      </div>
+      <fieldset class="opt" data-group="size"><legend><i>1</i>Size</legend><div class="chips chips--2"></div></fieldset>
+      <fieldset class="opt" data-group="base"><legend><i>2</i>Base <small>Pick one</small></legend><div class="chips"></div></fieldset>
+      <fieldset class="opt" data-group="granola"><legend><i>3</i>Granola <small>Pick one</small></legend><div class="chips"></div></fieldset>
+      <fieldset class="opt" data-group="fruit"><legend><i>4</i>Fruit <small class="opt__count">Up to 4</small></legend><div class="chips"></div></fieldset>
+      <fieldset class="opt" data-group="crunch"><legend><i>5</i>Crunch <small>+$0.75 each</small></legend><div class="chips"></div></fieldset>
+      <fieldset class="opt" data-group="drizzle"><legend><i>6</i>Drizzle <small>Pick one</small></legend><div class="chips"></div></fieldset>
+    </form>
+  </div>
+</section>
+
+<!-- SMOOTHIES (pinned sequence) -->
+<section class="seq seq--sm" id="smoothies" data-steps="3" aria-label="Smoothies">
+  <div class="seq__sticky">
+    <div class="seq__stage">
+      <canvas class="seq__canvas" data-seq="v4" ></canvas>
+      <img class="layer" data-layer="marble" data-src="sm03-marble" alt="">
+      <img class="layer" data-layer="row" data-src="sm04-row" alt="">
+    </div>
+    <div class="cards">
+      <article class="card" data-side="l"><p class="card__k">Smoothies</p><h3>Whole fruit <br>goes in</h3><p>Dragon fruit, mango, strawberries and banana. Nothing from a carton, nothing from concentrate.</p></article>
+      <article class="card" data-side="r"><p class="card__k">Blended to order</p><h3>Blended while <br>you watch</h3><p>Our Pink Mango is two smoothies poured together, so every sip is a little different.</p></article>
+      <article class="card card--row" data-side="c"><p class="card__k">The lineup</p><h3>Four to choose from</h3>
+        <ul class="smlist"><li><b>Purple Rain</b><span>açaí · banana · oat milk</span><em>$7.95</em></li><li><b>Pink Mango</b><span>pitaya · mango swirl</span><em>$8.45</em></li><li><b>Mango Gold</b><span>mango · pineapple · lime</span><em>$7.95</em></li><li><b>Green Glow</b><span>spinach · apple · ginger</span><em>$7.95</em></li></ul>
+      </article>
+    </div>
+    <div class="stepper" aria-hidden="true">
+      <span class="stepper__n">01</span><span class="stepper__of">/03</span>
+      <span class="stepper__label">Fruit in</span>
+      <span class="stepper__bar"><i></i></span>
+    </div>
+  </div>
+</section>
+
+<!-- MORE -->
+<section class="more" id="more" aria-labelledby="moreTitle">
+  <div class="more__head">
+    <p class="eyebrow"><span class="eyebrow__dot"></span>More on the menu</p>
+    <h2 id="moreTitle">Toast, oats and shots</h2>
+    <p class="lead">For the days you want something with your bowl. Everything is made in the shop that morning.</p>
+  </div>
+  <div class="cards3">
+    <article class="mcard" style="--tint:#E6EBDD"><img src="img/extra-toast.webp" alt="Two halves of sourdough toast, one with avocado and feta, one with peanut butter, banana and blueberries" loading="lazy" width="900" height="900"><h3>Two-way toast</h3><p>Sourdough, half smashed avocado with feta and chili, half peanut butter, banana and blueberries.</p><div class="mcard__f"><b>$8.95</b><button class="btn btn--primary btn--sm" data-add="toast">Add to bag</button></div></article>
+    <article class="mcard" style="--tint:#E7E3EE"><img src="img/extra-oats.webp" alt="Glass jar of overnight oats with berry compote, mango and raspberries" loading="lazy" width="900" height="900"><h3>Overnight oats</h3><p>Oats soaked in oat milk with chia, a berry compote layer and fresh fruit on top.</p><div class="mcard__f"><b>$6.95</b><button class="btn btn--primary btn--sm" data-add="oats">Add to bag</button></div></article>
+    <article class="mcard" style="--tint:#F6EBCF"><img src="img/extra-shots.webp" alt="Three wellness shots: ginger turmeric, beet and wheatgrass" loading="lazy" width="900" height="900"><h3>Wellness shots</h3><p>Ginger and turmeric, beet and lemon, or wheatgrass and apple. Cold-pressed every morning.</p><div class="mcard__f"><b>$3.95</b><button class="btn btn--primary btn--sm" data-add="shot">Add to bag</button></div></article>
+  </div>
+</section>
+
+<!-- FIND -->
+<section class="find" id="find" aria-labelledby="findTitle">
+  <div class="find__list">
+    <p class="eyebrow"><span class="eyebrow__dot"></span>Find us</p>
+    <h2 id="findTitle">Find a LUMA near you</h2>
+    <p class="lead">Order ahead and skip the line, or walk in and build it at the counter.</p>
+    <div class="filters" role="group" aria-label="Filter locations">
+      <button class="filter is-on" aria-pressed="true" data-f="all">All shops</button><button class="filter" aria-pressed="false" data-f="open">Open now</button><button class="filter" aria-pressed="false" data-f="delivery">Delivery</button><button class="filter" aria-pressed="false" data-f="parking">Parking</button>
+    </div>
+    <ul class="shops" id="shops"></ul>
+  </div>
+  <aside class="rewards" aria-label="LUMA rewards">
+    <div class="rcard">
+      <p class="rcard__k"><img class="rcard__logo" src="brand/luma_wortmarke_negativ-weiss.svg" alt="LUMA" width="415" height="101"> rewards</p>
+      <h3>Your 9th <br>bowl is free</h3>
+      <p class="rcard__p">Every bowl or smoothie earns a stamp. Add something to your bag and watch the card fill up.</p>
+      <ol class="stamps" id="stamps"></ol>
+      <p class="rcard__n" id="stampN">0 of 8 stamps</p>
+      <button class="rcard__btn" data-add="stamp" id="stampBtn">Earn your first stamp</button>
+    </div>
+  </aside>
+</section>
+</main>
+
+<footer class="foot">
+  <img class="foot__logo" src="brand/luma_footer_verlauf.svg" alt="LUMA" width="415" height="101" loading="lazy">
+  <div class="foot__cols">
+    <p>Açaí bowls, smoothies and toasts.<br>Open every day, 7 am to 8 pm.</p>
+    <p><a href="tel:+15550148">(555) 555-0148</a><br><a href="mailto:hello@lumabowls.example">hello@lumabowls.example</a></p>
+    <p><a href="#bowls">Menu</a><br><a href="#build">Build a bowl</a><br><a href="#find">Find a shop</a></p>
+  </div>
+  <p class="foot__legal">© 2026 LUMA Bowls. Demo website, all food photography is AI-generated for illustration. Prices and locations are examples.</p>
+</footer>
+<div class="progress" aria-hidden="true"><i id="progress"></i></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
