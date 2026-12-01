@@ -16,6 +16,10 @@ jobs:
         run: |
           cat deploy/part.* | base64 -d > site.tgz
           mkdir -p public_site && tar xzf site.tgz -C public_site
+          # archives may contain a top-level dist/ folder: flatten it so index.html sits at the site root
+          if [ ! -f public_site/index.html ] && [ -f public_site/dist/index.html ]; then
+            shopt -s dotglob && mv public_site/dist/* public_site/ && rmdir public_site/dist
+          fi
           touch public_site/.nojekyll
           # Do not drop the file used to enable Pages; rewrite only if missing.
           if [ ! -f public_site/pages-trigger.txt ]; then printf 'pages' > public_site/pages-trigger.txt; fi
